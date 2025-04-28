@@ -1,5 +1,4 @@
 # **FlexiMove**
-
 ## **Summary**
 The FlexiMove Platform is a comprehensive solution designed to facilitate the transport turnaround ("Verkehrswende") by integrating various mobility providers into a single platform. Users can search for, book, and pay for different types of vehicles (e-scooters, bicycles, e-bikes, e-cars) based on their current location, while providers can manage their vehicle fleets and track usage. The platform implements a microservice architecture with domain-driven design principles using Spring Boot, Spring Cloud, PostgreSQL with PostGIS extension, Redis, Kafka, Docker, and Kubernetes. Maven will be used to manage dependencies and to build project.
 
@@ -112,7 +111,9 @@ Actors: Users
 **## Description of the domain concepts (domain model)**
 Description of the domain concepts in the form of one or more DDD models and textual explanation (*Lab Assignment 2, Task 2.2; Lab Assignment 3; Lab Assignment 4*)
 
-![Domain model](https://github.com/user-attachments/assets/ba435a1e-5865-44ee-96ed-d08c2bca5451)
+![Domain model](![image](https://www.plantuml.com/plantuml/png/fLNDRXCn4BxlK_X64UeB8AXQ6eGgjQZg3tVZdMv6MTihpspQ2l7ksElPoDOgJO0Sal7yVpEVdNDY7NYqVVDEVTxtYRP7Wg1kjDCTM72iBhrZUE4teqolYNBahqR5p-FZrKfXEybVtMZLDHfm19FYdWEwJetHtMbRwS1gx4l541C_-v0pIHBL5ya-1EYG6CB9-tpM8w_1CHhDCEl6eOsds-2Vi4_Atusq75LRR1Tj5msK7POD_LVnvi0EVi0QJG__jWO9Na0IUH38LradtW-l0oYENwNodZMFf6ZwcGpVm5_x20wzKxq8PSGT40SqIKqg58TY59As7i-SjLnEsThX_OZtfMReV7XLHeJIkGKo0OTKg2opR7rPRZM63DlgbrN0RKptW59wXSJQ6KWsaRC17IkBxg8hZlhb5WBjHcBMO3QNtWuzfh2JT2lY30unv8ltcuJeU5f8n3vQfBfNnNcRfoAgbMP8S1CN0YUfLeDhHLbn9BlFfuKrHbKsQN59knll86xK4-UXJMbd0iKiisZI2FkIGmy1XtsGV-Po0l4QYJyLtPtj24xrabiHQbgq8iplWl5X1-vapdJ4Oc_rwr_UTuau2gLCKbi_kZnBYQvcNk-MurVKso536u8tGBlh6-1fZ0iu0jbtp_Y4ilhZuPLXnvAtnbncgDyvUHOi4EaEQjW4ZY_oZ6Aw7hHJI7UWMw5WGJkhm-OYsMGE1mPn1ttcrHe7UjDt-aSzFJtRNTwFokeDK9F_jyGe3rWq-cT7ZHnBKq8TpMjDILfwrAzVzYmrZTIloqrZhctfkaL31mw2PgYDGhNAFYEibXGz0XZ0RPbWwSC1kmu2DUVWsj7sVm00)chments/assets/ba435a1e-5865-44ee-96ed-d08c2bca5451)
+
+![Domail Model 2](https://www.plantuml.com/plantuml/png/fLNDRXCn4BxlK_X64UeB8AXQ6eGgjQZg3tVZdMv6MTihpspQ2l7ksElPoDOgJO0Sal7yVpEVdNDY7NYqVVDEVTxtYRP7Wg1kjDCTM72iBhrZUE4teqolYNBahqR5p-FZrKfXEybVtMZLDHfm19FYdWEwJetHtMbRwS1gx4l541C_-v0pIHBL5ya-1EYG6CB9-tpM8w_1CHhDCEl6eOsds-2Vi4_Atusq75LRR1Tj5msK7POD_LVnvi0EVi0QJG__jWO9Na0IUH38LradtW-l0oYENwNodZMFf6ZwcGpVm5_x20wzKxq8PSGT40SqIKqg58TY59As7i-SjLnEsThX_OZtfMReV7XLHeJIkGKo0OTKg2opR7rPRZM63DlgbrN0RKptW59wXSJQ6KWsaRC17IkBxg8hZlhb5WBjHcBMO3QNtWuzfh2JT2lY30unv8ltcuJeU5f8n3vQfBfNnNcRfoAgbMP8S1CN0YUfLeDhHLbn9BlFfuKrHbKsQN59knll86xK4-UXJMbd0iKiisZI2FkIGmy1XtsGV-Po0l4QYJyLtPtj24xrabiHQbgq8iplWl5X1-vapdJ4Oc_rwr_UTuau2gLCKbi_kZnBYQvcNk-MurVKso536u8tGBlh6-1fZ0iu0jbtp_Y4ilhZuPLXnvAtnbncgDyvUHOi4EaEQjW4ZY_oZ6Aw7hHJI7UWMw5WGJkhm-OYsMGE1mPn1ttcrHe7UjDt-aSzFJtRNTwFokeDK9F_jyGe3rWq-cT7ZHnBKq8TpMjDILfwrAzVzYmrZTIloqrZhctfkaL31mw2PgYDGhNAFYEibXGz0XZ0RPbWwSC1kmu2DUVWsj7sVm00)
 
 **## Architecture design**
 Describe the design of your architecture here, e.g. using UML models (class diagrams of the domain concepts, component diagrams of the microservice artifacts, deployment diagrams, etc.) and textual explanations. 
