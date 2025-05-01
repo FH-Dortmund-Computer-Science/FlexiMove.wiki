@@ -129,7 +129,15 @@ TODO Domain Model:
 
 ![Bounded Context with Context Mapping]
 <img width="667" alt="Снимок экрана 2025-05-01 в 15 31 58" src="https://github.com/user-attachments/assets/d76e7874-3e49-44be-aaf2-db3f10b1b487" />
-* Admin and Notification are optional, but they will be implemented inside of the User Management and Booking Context.
+* Admin (administration of users, vehicles, bookings, payments, and ratings information) and Notification (sending notifications e.g., booking confirmations, user has successfully registered confirmations) functionalities are optional, but Notification will be implemented inside of the User Management and Booking Context.
+
+| Context | Responsibility |
+|---------|----------------|
+| **User Management Context** | Registration, login and user management |
+| **Vehicle Management Context** | Managing vehicles and monitoring their status |
+| **Booking Management Context** | Booking vehicles and managing booking history |
+| **Payment Management Context** | Processing payments for bookings |
+| **Rating Management Context** | Rating vehicles and providers |
 
 **## Architecture design**
 Describe the design of your architecture here, e.g. using UML models (class diagrams of the domain concepts, component diagrams of the microservice artifacts, deployment diagrams, etc.) and textual explanations. 
