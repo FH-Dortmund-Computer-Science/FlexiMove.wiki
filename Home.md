@@ -142,6 +142,9 @@ Bounded Context with Context Mapping
 | **Payment Management Context** | Processing payments for bookings |
 | **Rating Management Context** | Rating vehicles and providers |
 
+Tactical Design of the Vehicle Management Bounded Context
+![Vehicle_Context_Tactical_Design](https://github.com/user-attachments/assets/1507c6c0-f10d-41a9-a0b3-33f15280377f)
+
 **## Architecture design**
 Describe the design of your architecture here, e.g. using UML models (class diagrams of the domain concepts, component diagrams of the microservice artifacts, deployment diagrams, etc.) and textual explanations. 
 
