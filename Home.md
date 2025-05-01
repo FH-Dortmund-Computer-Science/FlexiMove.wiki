@@ -126,7 +126,7 @@ TODO Domain Model:
 - Vehicle Type is an Enum, so remove all attributes from it
 - Remove ID from VehicleRestrictions class (it will not have its own table in the database) and add a License enum to it
 - Add BillingModel enum to the Vehicle class
-- Add Price to the Vehicle class
+- Add Price to the Vehicle entity (Price class consists of an "amount"-attribute and BillingModel Enum)
 - Remove Money cost from the Booking entity
 - Rename Money amount as "totalAmount" in the Payment entity
 
