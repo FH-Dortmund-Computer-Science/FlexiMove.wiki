@@ -127,6 +127,8 @@ TODO Domain Model:
 - Remove ID from VehicleRestrictions class (it will not have its own table in the database) and add a License enum to it
 - Add BillingModel enum to the Vehicle class
 
+![Bounded Context with Context Mapping](![image](https://github.com/user-attachments/assets/d76e7874-3e49-44be-aaf2-db3f10b1b487)
+
 ![Bounded Context with Context Mapping]
 <img width="667" alt="Снимок экрана 2025-05-01 в 15 31 58" src="https://github.com/user-attachments/assets/d76e7874-3e49-44be-aaf2-db3f10b1b487" />
 
