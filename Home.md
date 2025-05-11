@@ -114,7 +114,7 @@ To better understand the functional workflows and domain logic of our system, we
 We used the online whiteboarding platform Miro (https://miro.com/) to document the session digitally:
 [![Event-Storming](https://raw.githubusercontent.com/FH-Dortmund-Computer-Science/FlexiMove/main/images/Event-storming.jpg)](https://raw.githubusercontent.com/FH-Dortmund-Computer-Science/FlexiMove/main/images/Event-storming.jpg)
 
-*Click the image to open a full-size version in a new tab
+* Click the image to open a full-size version in a new tab
 
 **## Description of the domain concepts (domain model)**
 Description of the domain concepts in the form of one or more DDD models and textual explanation (*Lab Assignment 2, Task 2.2; Lab Assignment 3; Lab Assignment 4*)
