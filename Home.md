@@ -109,7 +109,7 @@ Actors: Users
 ```
 * Link to our Trello Board with further requirements: https://trello.com/b/mUwHjjVq/fleximove
 
-## **Event-storming session**
+### Event-storming session
 To better understand the functional workflows and domain logic of our system, we conducted an event-storming session — a collaborative modeling technique originally introduced by Alberto Brandolini. The goal was to explore the domain through the lens of domain events, actions and interactions in a highly visual and interactive format.
 We used the online whiteboarding platform Miro (https://miro.com/) to document the session digitally:
 ![Event-storming](https://github.com/user-attachments/assets/4f151f51-5d40-4ffd-b102-b092dc79340b)
