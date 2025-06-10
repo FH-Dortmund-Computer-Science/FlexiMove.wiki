@@ -159,6 +159,9 @@ Tactical Design of the Booking Management Bounded Context
 Tacttical Design of the Payment Service Bounded Context
 ![hLRRRk8m47tFLupwr5N43qG8jToggAL1GFTrPPnfyEBOMTkXYrRxx-kG2mw4GgNb0TapFcUEPyQZF6X3bCbJ3dEoJr6O6H4amM8raiBWR-FfBHCPKII5L0f9Dqgc24Rbw7ZqXiJoWua4tWdNheSpWMQV8KXbDj8pp72iOy4n6DJHl8pGhJN2tUL3T_37ym0e9rhNN8LBISvHMIVOdvyfIL7hgTKxbD8AIkuL_ifHcw06BShz](https://github.com/user-attachments/assets/d21530e4-c825-4803-8014-27a678807c69)
 
+Tactical Design of the Rating Service Bounded Context
+<img width="1076" alt="rating managment" src="https://github.com/user-attachments/assets/a1dc4d9f-cd75-4c77-8666-d4850502ebeb" />
+
 
 **## Architecture design**
 Describe the design of your architecture here, e.g. using UML models (class diagrams of the domain concepts, component diagrams of the microservice artifacts, deployment diagrams, etc.) and textual explanations. 
