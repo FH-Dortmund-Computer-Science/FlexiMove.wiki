@@ -229,11 +229,11 @@ Describe the design of your architecture here, e.g. using UML models (class diag
 
 - Rating Service
 
-- Framework: Spring Boot  
-- API layer: `RatingController` (REST endpoints for provider/vehicle ratings and averages)  
-- Domain logic: `RatingService` (handles scoring and averaging)  
-- Persistence: Spring Data JPA + H2 in-memory database  
-- Discovery: Eureka client  
-- Errors: GlobalExceptionHandler for handling not-found and generic exceptions
+     - Framework: Spring Boot  
+     - API layer: `RatingController` (REST endpoints for provider/vehicle ratings and averages)  
+     - Domain logic: `RatingService` (handles scoring and averaging)  
+     - Persistence: Spring Data JPA + H2 in-memory database  
+     - Discovery: Eureka client  
+     - Errors: GlobalExceptionHandler for handling not-found and generic exceptions
 
 
