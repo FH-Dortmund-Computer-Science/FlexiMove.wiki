@@ -162,6 +162,11 @@ Tacttical Design of the Payment Service Bounded Context
 Tactical Design of the Rating Service Bounded Context
 <img width="1076" alt="rating managment" src="https://github.com/user-attachments/assets/a1dc4d9f-cd75-4c77-8666-d4850502ebeb" />
 
+### Tactical Design of the Rating Management Bounded Context
+
+[![Rating Context Tactical Design](https://github.com/user-attachments/assets/a1dc4d9f-cd75-4c77-8666-d4850502ebeb)](https://github.com/user-attachments/assets/a1dc4d9f-cd75-4c77-8666-d4850502ebeb)
+
+
 
 **## Architecture design**
 Describe the design of your architecture here, e.g. using UML models (class diagrams of the domain concepts, component diagrams of the microservice artifacts, deployment diagrams, etc.) and textual explanations. 
