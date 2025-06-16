@@ -237,4 +237,23 @@ Describe the design of your architecture here, e.g. using UML models (class diag
      - Errors: GlobalExceptionHandler for handling not-found and generic exceptions
 
 ## **LEMMA**
+The Language Ecosystem for Modeling Microservice Architecture (LEMMA) was used for the model-driven development of the FlexiMove system. LEMMA is a framework for the domain-specific modeling of microservices and supports the structured separation of functional and technical aspects of a system. The aim is both to precisely describe the technical complexity of a domain and to create a basis for automated code generation and microservice architecture documentation.
+
+## Modeling the FlexiMove domains with LEMMA
+The FlexiMove system consists of several microservices, including Booking, Payment, Rating, User and Vehicle. The domain models were modeled using LEMMA and structured in separate contexts for each microservice. Central concepts of domain-driven design (DDD) such as entities, value objects, enumerations, aggregates and domain services (procedures) were used.
+
+### Booking Service:
+The booking logic was modeled as a booking entity with a large number of value objects (e.g. GeoLocation, TimeFrame, Trip). The booking status (BookingStatus) and relevant domain operations (e.g. confirm(), startTrip(), endTrip()) were explicitly defined via procedures and enums. This clearly structures the lifecycle management of bookings.
+
+### Payment Service:
+Payment processing is based on the payment entity, which encapsulates central values such as amount, currency, billingModel and paymentStatus. Value objects were also used here for clear typing and structuring (e.g. PaymentId, Amount).
+
+### Rating Service:
+Both vehicle and provider ratings were modeled as separate entities (RatingVehicle, RatingProvider). Ratings each consist of a score (value object) as well as comments and metadata (e.g. timestamp, user ID). The separation of the rating types facilitates future extensions and service coupling.
+
+### User Service:
+The User Service uses an inheritance-based model in which the Customer and Provider extend the common User entity. Value objects such as Email, Password, Address and PaymentInfo ensure secure, consistent modeling. Different user roles were modeled using enums such as DriverLicenseType.
+
+### Vehicle Service:
+Vehicles were modeled as an independent Vehicle entity within the VehicleManagement aggregate. In addition to status information (VehicleStatus), price models (BillingModel) and usage restrictions (VehicleRestrictions) were also modeled using value objects and enums.
 
