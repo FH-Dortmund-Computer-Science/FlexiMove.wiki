@@ -236,4 +236,5 @@ Describe the design of your architecture here, e.g. using UML models (class diag
      - Discovery: Eureka client  
      - Errors: GlobalExceptionHandler for handling not-found and generic exceptions
 
-LEMMA
+## **LEMMA**
+
