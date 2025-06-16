@@ -255,5 +255,9 @@ Both vehicle and provider ratings were modeled as separate entities (RatingVehic
 The User Service uses an inheritance-based model in which the Customer and Provider extend the common User entity. Value objects such as Email, Password, Address and PaymentInfo ensure secure, consistent modeling. Different user roles were modeled using enums such as DriverLicenseType.
 
 ### Vehicle Service:
-Vehicles were modeled as an independent Vehicle entity within the VehicleManagement aggregate. In addition to status information (VehicleStatus), price models (BillingModel) and usage restrictions (VehicleRestrictions) were also modeled using value objects and enums.
-
+The Vehicle entity maps central properties of a vehicle, such as identificationNumber, vehicleType, status, price and location information as well as usage restrictions.
+The business logic was mapped using the following value objects:
+-IdentificationNumber (for unique identification),
+-Location (geocoordinates),
+-Price (consisting of amount and BillingModel) and
+-VehicleRestrictions (e.g. age restriction, driver's license type).
