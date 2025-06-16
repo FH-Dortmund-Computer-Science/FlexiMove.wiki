@@ -257,7 +257,7 @@ The User Service uses an inheritance-based model in which the Customer and Provi
 ### Vehicle Service:
 The Vehicle entity maps central properties of a vehicle, such as identificationNumber, vehicleType, status, price and location information as well as usage restrictions.
 The business logic was mapped using the following value objects:
--IdentificationNumber (for unique identification),
--Location (geocoordinates),
--Price (consisting of amount and BillingModel) and
--VehicleRestrictions (e.g. age restriction, driver's license type).
+* IdentificationNumber (for unique identification),
+* Location (geocoordinates),
+* Price (consisting of amount and BillingModel) and
+* VehicleRestrictions (e.g. age restriction, driver's license type)
