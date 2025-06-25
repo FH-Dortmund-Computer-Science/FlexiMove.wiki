@@ -19,9 +19,9 @@ The RatingService enables users to rate vehicles and providers, update ratings, 
 The BookingService manages vehicle bookings, including creation, trip start and end, and payment processing. It validates user data, updates vehicle status, supports payment fallback handling, and allows deleting bookings and associated payments. It also provides booking details and lists for users.
 
 ## **Functionality**
-### Functional requirements (Lab Assignment 2, Task 2.1)
+### Functional requirements 
 ```
-Functional requirements for User-Context
+### Functional requirements for User-Context
 ID: Flexi-1
 Name: User Account Management
 Description:
@@ -42,7 +42,7 @@ Priority: High
 Actors: Providers, Users
 ```
 ```
-ID: Flexi-70
+ID: Flexi-3
 Name: User Data Management
 Description:
 Storage and management of user data such as address, password, email, phone number, and payment information.
@@ -50,7 +50,7 @@ Priority: High
 Actors: User, System
 ```
 ```
-ID: Flexi-71
+ID: Flexi-4
 Name: Unique Email Addresses
 Description:
 Ensure that each email address exists only once in the system (unique constraint).
@@ -58,7 +58,7 @@ Priority: High
 Actors: System
 ```
 ```
-ID: Flexi-72
+ID: Flexi-5
 Name: Dynamically Determine User Roles
 Description:
 Determine and assign user roles based on the concrete class implementation after loading the entity.
@@ -66,16 +66,15 @@ Priority: Medium
 Actors: System
 ```
 ```
-ID: Flexi-73
+ID: Flexi-6
 Name: Registration Requirement
 Description:
 Mark whether a user is registered to manage status.
 Priority: High
 Actors: User, System
-
 ```
 ```
-ID: Flexi-74
+ID: Flexi-7
 Name: User Management
 Description:
 Management of user data including retrieving all users, searching by ID, and deleting users.
@@ -83,7 +82,7 @@ Priority: High
 Actors: System, Administrator
 ```
 ```
-ID: Flexi-75
+ID: Flexi-8
 Name: Password Change
 Description:
 Enable secure password changes with encryption.
@@ -91,18 +90,274 @@ Priority: High
 Actors: User, System
 ```
 ```
+ID: Flexi-9
+Name: Email Update and Validation
+Description:
+Update the user’s email with validation to ensure uniqueness in the system.
+Priority: High
+Actors: User, System
 ```
 ```
+ID: Flexi-10
+Name: Update Personal Information
+Description:
+Modify personal information (phone number, name, driver license type, date of birth) for customers and providers.
+Priority: Medium
+Actors: User, System
 ```
 ```
+ID: Flexi-11
+Name: Update Payment and Address Information
+Description:
+Manage and update users’ payment and address data.
+Priority: Medium
+Actors: User, System
+```
+```
+ID: Flexi-12
+Name: Manage Company Data for Providers
+Description:
+Special management of company name data for providers.
+Priority: Medium
+Actors: Provider, System
+```
+```
+ID: Flexi-13
+Name: Password Verification
+Description:
+Validate password correctness by comparing input with the encrypted stored value.
+Priority: High
+Actors: User, System
+```
+```
+ID: Flexi-14
+Name: Delete Users Including Dependencies
+Description:
+Delete users and their dependent data such as ratings, bookings, or vehicles, depending on user type (Customer or Provider).
+Priority: High
+Actors: Administrator, System
+```
+```
+### Functional requirements for Vehicle-Context
+ID: Flexi-15
+Name: Vehicle Registration
+Description:
+Providers can register new vehicles in the system with all relevant data (model, location, price, restrictions, etc.).
+Priority: High
+Actors: Provider
+```
+```
+ID: Flexi-16
+Name: Edit Vehicle
+Description:
+Providers can update vehicles as long as they are not booked or in use. This includes price, model, type, location, restrictions, and status.
+Priority: High
+Actors: Provider
+```
+```
+ID: Flexi-17
+Name: Delete Vehicle
+Description:
+Vehicles can be deleted if they are not in status BOOKED or IN_USE. Bookings and ratings related to the vehicle are also removed.
+Priority: High
+Actors: Provider, System
+```
+```
+ID: Flexi-18
+Name: Update Vehicle Status
+Description:
+The status of a vehicle can be updated (e.g., from AVAILABLE to IN_USE).
+Priority: Medium
+Actors: System, Provider
+```
+```
+ID: Flexi-19
+Name: Update Vehicle Location
+Description:
+The current location of a vehicle can be updated using coordinates.
+Priority: Medium
+Actors: System
+```
+```
+ID: Flexi-20
+Name: Show Provider Vehicles
+Description:
+Displays all vehicles of a specific provider, including average ratings, location address, and restrictions.
+Priority: Medium
+Actors: Provider
+```
+```
+ID: Flexi-21
+Name: Find Available Vehicles Nearby
+Description:
+Vehicles with status AVAILABLE are searched within a radius around a target coordinate, including distance calculation and display of ratings, provider name, and location.
+Priority: High
+Actors: User
+```
+```
+ID: Flexi-22
+Name: Retrieve Billing Model
+Description:
+Shows the billing model (e.g., per minute, per km) and the rate of a specific vehicle.
+Priority: Medium
+Actors: User, Provider
+```
+```
+ID: Flexi-23
+Name: Validate Vehicle Information
+Description:
+Checks during vehicle editing whether license type and age limit are correctly set depending on the vehicle type.
+Priority: High
+Actors: System
+```
+```
+ID: Flexi-24
+Name: External System Integration (Rating, Booking, User)
+Description:
+Communication with external services to manage ratings, bookings, and to query provider information.
+Priority: High
+Actors: System
+```
+```
+### Functional requirements for Booking-Context
+ID: Flexi-25
+Name: Booking Management (Creation, Status, Trip)
+Description:
+Management of the complete booking lifecycle: creating bookings, status changes (confirmation, start, completion, cancellation), as well as recording and summarizing trip information.
+Priority: High
+Actors: User, System
+```
+```
+ID: Flexi-26
+Name: Booking Conversion (DTO Mapping)
+Description:
+Conversion of persisted booking data into transferable data objects (DTOs) for use in interfaces and frontend displays.
+Priority: Medium
+Actors: System
+```
+```
+ID: Flexi-27
+Name: Cost Calculation Based on Tariff Model
+Description:
+Calculation of trip costs after booking completion – depending on the selected tariff model: time-based or distance-based. Results are rounded commercially.
+Priority: High
+Actors: System
+```
+```
+ID: Flexi-28
+Name: Generate Trip Summary
+Description:
+Creation of a structured summary of all relevant trip data (duration, distance, cost, start/end time, locations) for completed bookings.
+Priority: Medium
+Actors: System
+```
+```
+ID: Flexi-29
+Name: Location Retrieval for Active or Completed Booking
+Description:
+Return of the last known position based on trip history or destination for applications such as vehicle tracking or user information.
+Priority: Low
+Actors: System
 
+```
+```
+### Functional requirements for Payment-Context
 
+ID: Flexi-30
+Name: Payment Processing (Creation, Status Setting)
+Description:
+Creation of payments based on booking data, including transaction ID and status determination depending on the amount. The status is set to PENDING, COMPLETED, or FAILED.
+Priority: High
+Actors: System
 ```
 ```
-
-
+ID: Flexi-31
+Name: Payment Status Feedback
+Description:
+Provision of the current payment status (including amount, timestamp, transaction ID) based on the payment ID for monitoring or confirmation purposes.
+Priority: Medium
+Actors: User, System
 ```
 ```
+ID: Flexi-32
+Name: Event Publication After Payment Completion
+Description:
+After successful storage, an event regarding the payment status is published for further processing within the system.
+Priority: Medium
+Actors: System
+```
+```
+ID: Flexi-33
+Name: Deletion of User-Related Payments
+Description:
+Allows deletion of all payments associated with a user, e.g., during account termination or due to data privacy requirements. Includes error handling for non-existent payments.
+Priority: Medium
+Actors: System, Admin
+```
+```
+ID: Flexi-34
+Name: Booking-Related Payment Deletion
+Description:
+Deletes all payments associated with a booking – e.g., in case of cancellations or erroneous bookings. Includes error case handling.
+Priority: Medium
+Actors: System, Admin
+```
+```
+### Functional requirements for Rating-Context
+ID: Flexi-35
+Name: Vehicle Rating
+Description:
+Allows users to rate vehicles. Existing ratings by a user for a vehicle can be updated.
+Priority: High
+Actors: User, System
+```
+```
+ID: Flexi-36
+Name: Provider Rating
+Description:
+Allows users to rate providers. Existing ratings by a user for a provider can be updated.
+Priority: High
+Actors: User, System
+```
+```
+ID: Flexi-37
+Name: Retrieve Average Vehicle Rating
+Description:
+Returns the average rating of a vehicle. If no rating exists, 0 is returned.
+Priority: Medium
+Actors: System, User
+```
+```
+ID: Flexi-38
+Name: Retrieve Average Provider Rating
+Description:
+Returns the average rating of a provider. If no rating exists, 0 is returned.
+Priority: Medium
+Actors: System, User
+```
+```
+ID: Flexi-39
+Name: Delete All Ratings by User
+Description:
+Deletes all ratings made by a user for vehicles and providers, e.g., during account deletion.
+Priority: Medium
+Actors: System, Admin
+```
+```
+ID: Flexi-40
+Name: Delete All Ratings of a Provider
+Description:
+Deletes all ratings associated with a specific provider.
+Priority: Medium
+Actors: System, Admin
+```
+```
+ID: Flexi-41
+Name: Delete All Ratings of a Vehicle
+Description:
+Deletes all ratings associated with a specific vehicle.
+Priority: Medium
+Actors: System, Admin
 
 
 * Link to our Trello Board with further requirements: https://trello.com/b/mUwHjjVq/fleximove
