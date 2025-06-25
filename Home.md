@@ -6,6 +6,7 @@ The FlexiMove Platform is a comprehensive solution designed to facilitate the tr
 * Customers can make booking
 * Customers can submit ratings.
 The application is organized as follows:
+
 The User context mainly handles user management, such as login, registration, and updating email or addresses.
 
 The Vehicle class manages all vehicles. The VehicleService controls their lifecycle, including registration, editing, deletion, and finding available vehicles. It also processes ratings, bookings, location data, and offers functions to query vehicles by provider as well as manage restrictions and billing models.
