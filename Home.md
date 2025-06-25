@@ -20,7 +20,6 @@ The BookingService manages vehicle bookings, including creation, trip start and 
 
 ## **Functionality**
 ### Functional requirements 
-```
 ### Functional requirements for User-Context
 ```
 ```
