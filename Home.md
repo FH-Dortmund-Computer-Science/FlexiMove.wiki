@@ -154,7 +154,7 @@ Bounded Context with Context Mapping
 
 
 Tactical Design of the User Management Bounded Context
-
+![TactialDesign-2025-04-27-1555](https://github.com/user-attachments/assets/01e52b2c-1441-4ff7-9e4c-dce6e7624e2c)
 
 
 Tactical Design of the Vehicle Management Bounded Context
