@@ -1,6 +1,20 @@
 # **FlexiMove**
 ## **Summary**
-The FlexiMove Platform is a comprehensive solution designed to facilitate the transport turnaround ("Verkehrswende") by integrating various mobility providers into a single platform. Users can search for, book, and pay for different types of vehicles (e-scooters, bicycles, e-bikes, e-cars) based on their current location, while providers can manage their vehicle fleets and track usage. The platform implements a microservice architecture with domain-driven design principles using Spring Boot, Spring Cloud. Maven will be used to manage dependencies and to build project.
+The FlexiMove Platform is a comprehensive solution designed to facilitate the transport turnaround ("Verkehrswende") by integrating various mobility providers into a single platform.
+*Users can register as providers or customers
+*Providers can manage their vehicles
+*Customers can make booking
+*Customers can submit ratings.
+The application is organized as follows:
+The User context mainly handles user management, such as login, registration, and updating email or addresses.
+
+The Vehicle class manages all vehicles. The VehicleService controls their lifecycle, including registration, editing, deletion, and finding available vehicles. It also processes ratings, bookings, location data, and offers functions to query vehicles by provider as well as manage restrictions and billing models.
+
+The PaymentProcessingService handles payment processing for bookings. It creates payment records, simulates payment statuses (completed, failed, pending), allows querying payment status, and supports deleting payments by user or booking ID.
+
+The RatingService enables users to rate vehicles and providers, update ratings, calculate averages, and delete all ratings for a user, provider, or vehicle.
+
+The BookingService manages vehicle bookings, including creation, trip start and end, and payment processing. It validates user data, updates vehicle status, supports payment fallback handling, and allows deleting bookings and associated payments. It also provides booking details and lists for users.
 
 ## **Functionality**
 ### Functional requirements (Lab Assignment 2, Task 2.1)
