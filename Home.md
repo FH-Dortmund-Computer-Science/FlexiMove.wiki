@@ -176,26 +176,17 @@ Describe the design of your architecture here, e.g. using UML models (class diag
 
 ## **Technologies**
 
-    - Spring Boot : 
-    - Spring Cloud : 
-    - PostgreSQL :  
-    - PostGIS : 
-    - Redis : cache
-    - Kafka : 
-    - Docker : containerization
-    - Kubernetes : container orchestrization
+    - Spring Boot
+    - Spring Cloud
     - Maven: dependency management
-
-
-## **Solution architecture**
-
 
 - User Service
 
-    - Implemented with Spring Boot and Spring Security
-    - Stores user data in MongoDB
-    - Exposes REST APIs for user registration, authentication, and profile management
-    - Uses JWT for stateless authentication
+The UserService is a Spring-based service that provides the core business logic for managing users in a carsharing or booking system. It supports two user roles:
+
+* * Customer (end user)
+
+* * Provider (vehicle provider)
 
 
 - Provider Service
