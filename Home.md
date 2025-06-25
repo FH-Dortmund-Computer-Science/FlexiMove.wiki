@@ -4,7 +4,8 @@ The FlexiMove Platform is a comprehensive solution designed to facilitate the tr
 * Users can register as providers or customers
 * Providers can manage their vehicles
 * Customers can make booking
-* Customers can submit ratings.
+* Customers can submit ratings
+
 The application is organized as follows:
 
 The User context mainly handles user management, such as login, registration, and updating email or addresses.
