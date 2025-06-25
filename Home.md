@@ -22,6 +22,7 @@ The BookingService manages vehicle bookings, including creation, trip start and 
 ### Functional requirements 
 ```
 ### Functional requirements for User-Context
+```
 ID: Flexi-1
 Name: User Account Management
 Description:
@@ -358,7 +359,8 @@ Description:
 Deletes all ratings associated with a specific vehicle.
 Priority: Medium
 Actors: System, Admin
-
+```
+```
 
 * Link to our Trello Board with further requirements: https://trello.com/b/mUwHjjVq/fleximove
 
