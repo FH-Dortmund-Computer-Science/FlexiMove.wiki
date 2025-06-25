@@ -22,7 +22,6 @@ The BookingService manages vehicle bookings, including creation, trip start and 
 ### Functional requirements 
 ##Functional requirements for User-Context
 ```
-```
 ID: Flexi-1
 Name: User Account Management
 Description:
@@ -31,7 +30,6 @@ A Customer registers using their personal information, can search for vehicles, 
 A Provider registers with a company name, manages their vehicle fleet, and receives ratings from customers.
 Priority: High
 Actors: Providers, Users
-```
 ```
 ID: Flexi-2
 Name: User Account Management
