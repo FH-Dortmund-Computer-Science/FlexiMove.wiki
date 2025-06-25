@@ -1,8 +1,8 @@
 # **FlexiMove**
 ## **Summary**
 The FlexiMove Platform is a comprehensive solution designed to facilitate the transport turnaround ("Verkehrswende") by integrating various mobility providers into a single platform.
-* * Users can register as providers or customers
-* * Providers can manage their vehicles
+* Users can register as providers or customers
+* Providers can manage their vehicles
 * * Customers can make booking
 * * Customers can submit ratings.
 The application is organized as follows:
