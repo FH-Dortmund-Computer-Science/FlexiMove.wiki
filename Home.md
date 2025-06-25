@@ -1,6 +1,6 @@
 # **FlexiMove**
 ## **Summary**
-The FlexiMove Platform is a comprehensive solution designed to facilitate the transport turnaround ("Verkehrswende") by integrating various mobility providers into a single platform. Users can search for, book, and pay for different types of vehicles (e-scooters, bicycles, e-bikes, e-cars) based on their current location, while providers can manage their vehicle fleets and track usage. The platform implements a microservice architecture with domain-driven design principles using Spring Boot, Spring Cloud, PostgreSQL with PostGIS extension, Redis, Kafka, Docker, and Kubernetes. Maven will be used to manage dependencies and to build project.
+The FlexiMove Platform is a comprehensive solution designed to facilitate the transport turnaround ("Verkehrswende") by integrating various mobility providers into a single platform. Users can search for, book, and pay for different types of vehicles (e-scooters, bicycles, e-bikes, e-cars) based on their current location, while providers can manage their vehicle fleets and track usage. The platform implements a microservice architecture with domain-driven design principles using Spring Boot, Spring Cloud. Maven will be used to manage dependencies and to build project.
 
 ## **Functionality**
 ### Functional requirements (Lab Assignment 2, Task 2.1)
@@ -8,7 +8,9 @@ The FlexiMove Platform is a comprehensive solution designed to facilitate the tr
 ID: Flexi-1
 Name: User Account Management
 Description:
-The platform must be able to manage user accounts for both providers and regular users. Registration, login, and access permissions are based on the user's role.
+A user can either be a Customer or a Provider. The permissions and available features differ based on the user's role
+A Customer registers using their personal information, can search for vehicles, make bookings, and complete payments.
+A Provider registers with a company name, manages their vehicle fleet, and receives ratings from customers.
 Priority: High
 Actors: Providers, Users
 ```
@@ -150,8 +152,15 @@ Bounded Context with Context Mapping
 | **Payment Management Context** | Processing payments for bookings |
 | **Rating Management Context** | Rating vehicles and providers |
 
+
+Tactical Design of the User Management Bounded Context
+
+
+
 Tactical Design of the Vehicle Management Bounded Context
 ![Vehicle_Context_Tactical_Design](https://github.com/user-attachments/assets/afe775fa-e264-497c-8a84-988f7bc056d8)
+
+
 
 Tactical Design of the Booking Management Bounded Context
 ![Booking_Context_Tactical_Design](https://www.plantuml.com/plantuml/png/hLL1R-8w4BxpAomkRTzxyBfNL4MbaAxGGbi1sxknXyHRnuxi2IrRzR-l4nmthgZAOGyeusy-ZsU-6PjhYzHWLSYUVHAgf8OMvBL7I4uLVpO24HJPKcd1OJQdN3yBbGMaq4gptEW229ggHgHGWFiIY3QOQmSmIQqT8ngngH1cJAkL-0tailVMwvMKFT4CIFz6wwSwxe8gjov08PbeXV22_IQRCxSqGAQwe4AHXUOWsz2atNjrDSuo0nb5M6gDITBi96H0DWV6Z8ySsPlULLamDVxJVGEuWrmm2JN-s9hUPP5YPKESLRFqFXG5t3hzO4JMhUbTJ5iSkRmLx1laNy8CK0GVvlp2eqqpraQK0G75epMZYe7ixdjplo16pNLAf0e5xZiIeCDTFOq_56DqXIxPkR1uzHtqN3EAGgl4kxd3tMcECVLMwwXCGtGER_da331jU1kdczqPUQIo0dA_-GKCBJcteYYbs0hW5o7vq1nNGKC_i9CaC8Akdp8QZOzuGLL5tBLQ9WS6aIRBTBnEf_-HoVtTxMovgCtLUhpqsE9XdXxCyTqadS_JQRSwFvahC3l1m3fCA0IpfGpQKn-COExZAUGrD5IoIhxFmaHRZ9NpiTCTABGVnPeqSyGRfwlem6rMIH9DXIlQd4ISQDSP-8eQpc_cKNx6zYMCIzViPYg2HXy3TIX1ehzxLpoQ0Nfe2aY5jB7QIoYr5QZD_bWJtxqXkwrG_6O_u_w05ZYyA06qT0TXKPMS8iJdfYy8Hb7PwXFVaIWN_oXvOkHweFi25BOk7_i7x5rTiX7NvgAq3lK5aVwtFlbdC23zo-7GcRM07UzmcCItvhXlncFy_QB6U7W2E_1Wa1mRvX4fguqKDWSRayCqdyJqu_mrDvxde_GU-NnOkp56VcBj_uNcTV_iAJlZyHgHofw-BtvRJjmRZv5BMcl3XQeJ9yy2yoy3nCCs8cX4be6nxg_z6XIl2la7)
