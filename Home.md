@@ -19,8 +19,8 @@ The RatingService enables users to rate vehicles and providers, update ratings, 
 The BookingService manages vehicle bookings, including creation, trip start and end, and payment processing. It validates user data, updates vehicle status, supports payment fallback handling, and allows deleting bookings and associated payments. It also provides booking details and lists for users.
 
 ## **Functionality**
-##Functional requirements 
-###Functional requirements for User-Context
+## **Functional requirements** 
+### **Functional requirements for User-Context**
 ```
 ID: Flexi-1
 Name: User Account Management
