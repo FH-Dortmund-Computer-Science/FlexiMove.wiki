@@ -218,9 +218,9 @@ Communication with external services to manage ratings, bookings, and to query p
 Priority: High
 Actors: System
 ```
-```
-### Functional requirements for Booking-Context
-```
+
+### **Functional requirements for Booking-Context**
+
 ```
 ID: Flexi-25
 Name: Booking Management (Creation, Status, Trip)
@@ -262,9 +262,7 @@ Priority: Low
 Actors: System
 
 ```
-```
-### Functional requirements for Payment-Context
-```
+### **Functional requirements for Payment-Context**
 ```
 ID: Flexi-30
 Name: Payment Processing (Creation, Status Setting)
@@ -305,9 +303,7 @@ Deletes all payments associated with a booking – e.g., in case of cancellation
 Priority: Medium
 Actors: System, Admin
 ```
-```
-### Functional requirements for Rating-Context
-```
+### **Functional requirements for Rating-Context**
 ```
 ID: Flexi-35
 Name: Vehicle Rating
