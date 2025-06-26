@@ -136,8 +136,12 @@ Description:
 Delete users and their dependent data such as ratings, bookings, or vehicles, depending on user type (Customer or Provider).
 Priority: High
 Actors: Administrator, System
+```
+```
 
 ### **Functional requirements for Vehicle-Context**
+
+
 ```
 ```
 ID: Flexi-15
