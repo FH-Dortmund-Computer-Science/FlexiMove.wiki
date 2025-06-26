@@ -19,7 +19,7 @@ The RatingService enables users to rate vehicles and providers, update ratings, 
 The BookingService manages vehicle bookings, including creation, trip start and end, and payment processing. It validates user data, updates vehicle status, supports payment fallback handling, and allows deleting bookings and associated payments. It also provides booking details and lists for users.
 
 ## **Functionality**
-### Functional requirements 
+###Functional requirements 
 ##Functional requirements for User-Context
 ```
 ID: Flexi-1
@@ -220,6 +220,8 @@ Actors: System
 ```
 ```
 ### Functional requirements for Booking-Context
+```
+```
 ID: Flexi-25
 Name: Booking Management (Creation, Status, Trip)
 Description:
@@ -262,7 +264,8 @@ Actors: System
 ```
 ```
 ### Functional requirements for Payment-Context
-
+```
+```
 ID: Flexi-30
 Name: Payment Processing (Creation, Status Setting)
 Description:
@@ -304,6 +307,8 @@ Actors: System, Admin
 ```
 ```
 ### Functional requirements for Rating-Context
+```
+```
 ID: Flexi-35
 Name: Vehicle Rating
 Description:
