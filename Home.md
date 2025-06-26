@@ -360,8 +360,6 @@ Deletes all ratings associated with a specific vehicle.
 Priority: Medium
 Actors: System, Admin
 ```
-```
-
 * Link to our Trello Board with further requirements: https://trello.com/b/mUwHjjVq/fleximove
 
 ### Event-storming session
