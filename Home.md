@@ -137,12 +137,7 @@ Delete users and their dependent data such as ratings, bookings, or vehicles, de
 Priority: High
 Actors: Administrator, System
 ```
-```
-
 ### **Functional requirements for Vehicle-Context**
-
-
-```
 ```
 ID: Flexi-15
 Name: Vehicle Registration
