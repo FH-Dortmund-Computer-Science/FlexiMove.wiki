@@ -18,9 +18,9 @@ The application is organized as follows:
 
 **Rating Service** enables users to submit and update ratings for both vehicles and providers. It calculates average ratings and supports bulk deletion of ratings based on user, provider, or vehicle.
 
-## **Functionality**
-## **Functional requirements** 
-### **Functional requirements for User-Context**
+## Functionality
+### Functional requirements 
+#### **Functional requirements for User-Context**
 ```
 ID: Flexi-1
 Name: User Account Management
@@ -129,7 +129,7 @@ Delete users and their dependent data such as ratings, bookings, or vehicles, de
 Priority: High
 Actors: System
 ```
-### **Functional requirements for Vehicle-Context**
+#### **Functional requirements for Vehicle-Context**
 ```
 ID: Flexi-14
 Name: Vehicle Registration
@@ -211,7 +211,7 @@ Priority: Medium
 Actors: User
 ```
 
-### **Functional requirements for Booking-Context**
+#### **Functional requirements for Booking-Context**
 ```
 ID: Flexi-24
 Name: Booking Management (Creation, Status, Trip)
@@ -252,7 +252,7 @@ Users should be able to view their previous bookings. The history should include
 Priority: Medium
 Actors: Users
 ```
-### **Functional requirements for Payment-Context**
+#### **Functional requirements for Payment-Context**
 ```
 ID: Flexi-29
 Name: Payment Processing (Creation, Status Setting)
@@ -285,7 +285,7 @@ There must be a possibility to delete all payments associated with a booking, e.
 Priority: Medium
 Actors: System
 ```
-### **Functional requirements for Rating-Context**
+#### **Functional requirements for Rating-Context**
 ```
 ID: Flexi-33
 Name: Vehicle Rating
@@ -344,15 +344,13 @@ Actors: System
 ```
 * Link to our Trello Board with further requirements: https://trello.com/b/mUwHjjVq/fleximove
 
-## Event-storming session
+### Domain Description (*Lab Assignment 2, Task 2.2; Lab Assignment 3; Lab Assignment 4*)
+#### Event-storming session
 To better understand the functional workflows and domain logic of our system, we conducted an event-storming session - a collaborative modeling technique originally introduced by Alberto Brandolini. The goal was to explore the domain through the lens of domain events, actions and interactions in a highly visual and interactive format.
 We used the online whiteboarding platform Miro (https://miro.com/) to document the session digitally:
 [![Event-Storming](https://raw.githubusercontent.com/FH-Dortmund-Computer-Science/FlexiMove/main/images/Event-storming.jpg)](https://raw.githubusercontent.com/FH-Dortmund-Computer-Science/FlexiMove/main/images/Event-storming.jpg)
 
 * Click the image to open a full-size version in a new tab
-
-## Description of the domain concepts (domain model)
-Description of the domain concepts in the form of one or more DDD models and textual explanation (*Lab Assignment 2, Task 2.2; Lab Assignment 3; Lab Assignment 4*)
 
 #### Domain Model
 ![Domain model](https://www.plantuml.com/plantuml/png/fLHBJzmm4BxdLun0Qa45bVCALYo1bP3AGx3GNeqpBDOcTcHFg6Yr_xsEaucCIz93EItp_XxEgIDXgQdAp6sKheKL5SXIEBSWikgf8RoKHj-hNmX76PaQoC2J8J8L5CgY96Lqbds6avCJEBjvk3w_E8VyvdfryMCrWyi2DIbwWq-maD8qcbnRcDL2RiGQOUV1eVN9MsjULU5_NWdjuvNlse7V6NINGAWwFeQznS7kSfddHqVxC9-70e0lO76j7A7Ts-y3eg6NTh4KX4EmgGl_hz_qhCekkiru0n_m_rkg061P8bAyWr5S5c73uy5kdY_zNxiXEMAaA8EEXiF3UJyf0-u8qQWzsuug4YwBQ7ulnoE-A5dYY0oS7UV8LwcrJYY_9q6DIuBVZ1IjTPYaPCVghSO9fivKMIgzlZ85bkDbFAmxuDzrT-Z8gk3ej3e6gLnkghfKGjDtHIzxZKFBA7XK42J2acG-M9XKn0ZJvXXLQW8kd87vwL7C9wnmPip6htZlW3uOoSvr4xA7JyWWCEfY-2s5bbYc8g-igfdWnQAbE7bfqjXYp24hLU6TqEifVt3ln--80Nc-mYbfY1SayM7eh0FyrGEDdoKN-tmbDkZ9JpKTyihrJmMBIObknLk5VtqqEHg9n9KJ8jNMI7HkaCRYSzChjUrEo8tMA6cuamoFpM8UUDKCrgZH2WfGno3S2VAD2O8-60FmeMcJjOlOwWmY17kAUoJ9m7jfx9HJSbCDlAL6uPiyw7ZQkmGFY7p0MS-FUkri43Sm1fY5wzCyEoPARxDJr4LJbNy0)
@@ -393,7 +391,7 @@ Description of the domain concepts in the form of one or more DDD models and tex
 ![Tactical Design Edited](https://github.com/user-attachments/assets/e81df734-e208-48d9-b524-28f76a879882)
 
 
-**## Architecture design**
+### Frontend design
 Describe the design of your architecture here, e.g. using UML models (class diagrams of the domain concepts, component diagrams of the microservice artifacts, deployment diagrams, etc.) and textual explanations. 
 
 
