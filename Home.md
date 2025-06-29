@@ -393,7 +393,7 @@ We used the online whiteboarding platform Miro (https://miro.com/) to document t
 
 
 ### Frontend overview
-This section provides a structured overview of the FlexiMove frontend, which was build with Angular, highlighting the two distinct perspectives:
+This section provides a structured overview of the FlexiMove frontend, which was built with Angular, highlighting the two distinct perspectives:
 * Private customers, who use the app to search, book and manage their vehicle bookings
 * Business providers, who use the app to monitor and manage their fleet
 
