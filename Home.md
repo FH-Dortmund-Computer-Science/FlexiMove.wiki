@@ -401,20 +401,20 @@ This section provides a structured overview of the FlexiMove frontend, which was
 **Key Features:**
 
 * Vehicle Search & Discovery
-** Customers can search for nearby available vehicles by entering an address (manually or using their current location) and a search radius. The results are shown on a map and in a detailed list. Vehicles can be sorted (e.g., by price, distance, ratings) and filtered based on type, license requirements, booking duration and more. 
+* * Customers can search for nearby available vehicles by entering an address (manually or using their current location) and a search radius. The results are shown on a map and in a detailed list. Vehicles can be sorted (e.g., by price, distance, ratings) and filtered based on type, license requirements, booking duration and more. 
 > **Note:** 
 >Vehicle Search is using the Geocoding API https://geocode.maps.co internally, so sometimes it can come to the "Error fetching vehicles"-failure because of the limited use of the corresponding API.
 * Booking Functionality
-** When booking a vehicle, the app automatically checks if the user meets the vehicle's age and license requirements. Bookings are confirmed and shown in the “My Bookings” section.
+* * When booking a vehicle, the app automatically checks if the user meets the vehicle's age and license requirements. Bookings are confirmed and shown in the “My Bookings” section.
 * Booking Management
-** Customers can view all their bookings and perform actions such as cancel booking, start trip, end trip or pay—depending on the booking status. Completed, paid and cancelled trips allow submitting optional ratings for the vehicle and provider.
+* * Customers can view all their bookings and perform actions such as cancel booking, start trip, end trip or pay—depending on the booking status. Completed, paid and cancelled trips allow submitting optional ratings for the vehicle and provider.
 > **Note:** 
 >A booking can be cancelled only if it's confirmed and has not been started yet.
 >A booking ...
 * Rating Submission
-** After using a vehicle, customers can rate both the vehicle and the provider. These ratings contribute to aggregated values shown in other users' search results.
+* * After using a vehicle, customers can rate both the vehicle and the provider. These ratings contribute to aggregated values shown in other users' search results.
 * User Profile
-** Customers can manage personal data such as name, date of birth, address, license type, phone number, email, password etc.. Login and logout functionality is also included.
+* * Customers can manage personal data such as name, date of birth, address, license type, phone number, email, password etc.. Login and logout functionality is also included.
 
 
 ## **Technologies**
