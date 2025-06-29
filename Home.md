@@ -354,24 +354,10 @@ We used the online whiteboarding platform Miro (https://miro.com/) to document t
 **## Description of the domain concepts (domain model)**
 Description of the domain concepts in the form of one or more DDD models and textual explanation (*Lab Assignment 2, Task 2.2; Lab Assignment 3; Lab Assignment 4*)
 
-![Domain model](![image](https://www.plantuml.com/plantuml/png/fLNDRXCn4BxlK_X64UeB8AXQ6eGgjQZg3tVZdMv6MTihpspQ2l7ksElPoDOgJO0Sal7yVpEVdNDY7NYqVVDEVTxtYRP7Wg1kjDCTM72iBhrZUE4teqolYNBahqR5p-FZrKfXEybVtMZLDHfm19FYdWEwJetHtMbRwS1gx4l541C_-v0pIHBL5ya-1EYG6CB9-tpM8w_1CHhDCEl6eOsds-2Vi4_Atusq75LRR1Tj5msK7POD_LVnvi0EVi0QJG__jWO9Na0IUH38LradtW-l0oYENwNodZMFf6ZwcGpVm5_x20wzKxq8PSGT40SqIKqg58TY59As7i-SjLnEsThX_OZtfMReV7XLHeJIkGKo0OTKg2opR7rPRZM63DlgbrN0RKptW59wXSJQ6KWsaRC17IkBxg8hZlhb5WBjHcBMO3QNtWuzfh2JT2lY30unv8ltcuJeU5f8n3vQfBfNnNcRfoAgbMP8S1CN0YUfLeDhHLbn9BlFfuKrHbKsQN59knll86xK4-UXJMbd0iKiisZI2FkIGmy1XtsGV-Po0l4QYJyLtPtj24xrabiHQbgq8iplWl5X1-vapdJ4Oc_rwr_UTuau2gLCKbi_kZnBYQvcNk-MurVKso536u8tGBlh6-1fZ0iu0jbtp_Y4ilhZuPLXnvAtnbncgDyvUHOi4EaEQjW4ZY_oZ6Aw7hHJI7UWMw5WGJkhm-OYsMGE1mPn1ttcrHe7UjDt-aSzFJtRNTwFokeDK9F_jyGe3rWq-cT7ZHnBKq8TpMjDILfwrAzVzYmrZTIloqrZhctfkaL31mw2PgYDGhNAFYEibXGz0XZ0RPbWwSC1kmu2DUVWsj7sVm00)chments/assets/ba435a1e-5865-44ee-96ed-d08c2bca5451)
+![Domain model](![image](https://www.plantuml.com/plantuml/png/fLHBJzmm4BxdLun0Qa45bVCALYo1bP3AGx3GNeqpBDOcTcHFg6Yr_xsEaucCIz93EItp_XxEgIDXgQdAp6sKheKL5SXIEBSWikgf8RoKHj-hNmX76PaQoC2J8J8L5CgY96Lqbds6avCJEBjvk3w_E8VyvdfryMCrWyi2DIbwWq-maD8qcbnRcDL2RiGQOUV1eVN9MsjULU5_NWdjuvNlse7V6NINGAWwFeQznS7kSfddHqVxC9-70e0lO76j7A7Ts-y3eg6NTh4KX4EmgGl_hz_qhCekkiru0n_m_rkg061P8bAyWr5S5c73uy5kdY_zNxiXEMAaA8EEXiF3UJyf0-u8qQWzsuug4YwBQ7ulnoE-A5dYY0oS7UV8LwcrJYY_9q6DIuBVZ1IjTPYaPCVghSO9fivKMIgzlZ85bkDbFAmxuDzrT-Z8gk3ej3e6gLnkghfKGjDtHIzxZKFBA7XK42J2acG-M9XKn0ZJvXXLQW8kd87vwL7C9wnmPip6htZlW3uOoSvr4xA7JyWWCEfY-2s5bbYc8g-igfdWnQAbE7bfqjXYp24hLU6TqEifVt3ln--80Nc-mYbfY1SayM7eh0FyrGEDdoKN-tmbDkZ9JpKTyihrJmMBIObknLk5VtqqEHg9n9KJ8jNMI7HkaCRYSzChjUrEo8tMA6cuamoFpM8UUDKCrgZH2WfGno3S2VAD2O8-60FmeMcJjOlOwWmY17kAUoJ9m7jfx9HJSbCDlAL6uPiyw7ZQkmGFY7p0MS-FUkri43Sm1fY5wzCyEoPARxDJr4LJbNy0)
 
 ![Domain model](https://www.plantuml.com/plantuml/png/fLNDRXCn4BxlK_X64UeB8AXQ6eGgjQZg3tVZdMv6MTihpspQ2l7ksElPoDOgJO0Sal7yVpEVdNDY7NYqVVDEVTxtYRP7Wg1kjDCTM72iBhrZUE4teqolYNBahqR5p-FZrKfXEybVtMZLDHfm19FYdWEwJetHtMbRwS1gx4l541C_-v0pIHBL5ya-1EYG6CB9-tpM8w_1CHhDCEl6eOsds-2Vi4_Atusq75LRR1Tj5msK7POD_LVnvi0EVi0QJG__jWO9Na0IUH38LradtW-l0oYENwNodZMFf6ZwcGpVm5_x20wzKxq8PSGT40SqIKqg58TY59As7i-SjLnEsThX_OZtfMReV7XLHeJIkGKo0OTKg2opR7rPRZM63DlgbrN0RKptW59wXSJQ6KWsaRC17IkBxg8hZlhb5WBjHcBMO3QNtWuzfh2JT2lY30unv8ltcuJeU5f8n3vQfBfNnNcRfoAgbMP8S1CN0YUfLeDhHLbn9BlFfuKrHbKsQN59knll86xK4-UXJMbd0iKiisZI2FkIGmy1XtsGV-Po0l4QYJyLtPtj24xrabiHQbgq8iplWl5X1-vapdJ4Oc_rwr_UTuau2gLCKbi_kZnBYQvcNk-MurVKso536u8tGBlh6-1fZ0iu0jbtp_Y4ilhZuPLXnvAtnbncgDyvUHOi4EaEQjW4ZY_oZ6Aw7hHJI7UWMw5WGJkhm-OYsMGE1mPn1ttcrHe7UjDt-aSzFJtRNTwFokeDK9F_jyGe3rWq-cT7ZHnBKq8TpMjDILfwrAzVzYmrZTIloqrZhctfkaL31mw2PgYDGhNAFYEibXGz0XZ0RPbWwSC1kmu2DUVWsj7sVm00)
 
-TODO Domain Model:
-- Add Rating
-- Add BankAccount to the User
-- Add other attributes to the provider and user (email, phone number, address)
-- Add Location class with the longitude and latitude for User and Vehicle (Location will not have its own id and database table)
-- Change GeoLocation to location class in the Booking (startLocation will be the current location of a user)
-- Remove the list of locations from the Trip class
-- Add ident number attribute to the vehicle (ident number's purpose is a unique identification number of e.g. a car)
-- Vehicle Type is an Enum, so remove all attributes from it
-- Remove ID from VehicleRestrictions class (it will not have its own table in the database) and add a License enum to it
-- Add BillingModel enum to the Vehicle class
-- Add Price to the Vehicle entity (Price class consists of an "amount"-attribute and BillingModel Enum)
-- Remove Money cost from the Booking entity
-- Rename Money amount as "totalAmount" in the Payment entity
 
 Bounded Context with Context Mapping
 <img width="667" alt="Снимок экрана 2025-05-01 в 15 31 58" src="https://github.com/user-attachments/assets/d76e7874-3e49-44be-aaf2-db3f10b1b487" />
