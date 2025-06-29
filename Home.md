@@ -414,7 +414,26 @@ This section provides a structured overview of the FlexiMove frontend, which was
 * Rating Submission
   * After using a vehicle, customers can rate both the vehicle and the provider. These ratings contribute to aggregated values shown in other users' search results.
 * User Profile
-  * Customers can manage personal data such as name, date of birth, address, license type, phone number, email, password etc.. Login and logout functionality is also included.
+  * Customers can manage personal data such as name, date of birth, address, license type, phone number, email, password etc.. Each user has a possibility to delete his/her account, if there are no unpaid or not cancelled bookings. Login and logout functionality is also included.
+
+#### Provider Interface
+**Key Features:**
+
+* Dashboard with Live Map and Statistics
+  * Providers see all their registered vehicles on an interactive map. A pie chart summarizes current statuses (e.g. available, in use, retired, maintenance etc.).
+* Vehicle Registration & Management
+  * Providers can register new vehicles by clicking the "Register Vehicle"-button and entering model, identification number, type, billing model, price, address and vehicle restrictions. Vehicles can be edited or deleted via the dashboard.
+> **Note:** 
+>A certain vehicle can be edited or deleted only if it's neither booked nor in use.
+* Rating Data
+  * Each vehicle contains up-to-date information about its current average rating.
+  * Provider has a possibility to see his/her current average rating on the main page.
+* Account Management
+  * The "My Account" section allows business users to update their company name, contact information, email, password, and optionally payment info.
+* Account Deletion
+  * Providers can delete their account. This also removes their vehicles and associated data, such as complete booking, rating and payment information.
+> **Note:** 
+>An account can be deleted only if all vehicles are neither booked nor in use. For the available ones it's possible to change their status to "Retired".
 
 
 ## **Technologies**
