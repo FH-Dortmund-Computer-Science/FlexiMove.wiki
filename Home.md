@@ -8,11 +8,15 @@ The FlexiMove Platform is a comprehensive solution designed to facilitate the tr
 
 The application is organized as follows:
 
-User Service handles user-related functionality such as registration, login, and updating personal information (e.g., email and address).
-Vehicle Service manages all vehicle-related data. The VehicleService oversees the vehicle lifecycle, including registration, editing, deletion, availability checks, and restrictions. It also manages vehicle ratings, bookings, location tracking, and billing models. Providers can query and manage their own vehicles.
-Payment Service handles the creation and management of payments for bookings. It simulates payment statuses (e.g., completed, failed, pending), supports querying payment details, and allows deletion of payment records by user or booking ID.
-Rating Service enables users to submit and update ratings for both vehicles and providers. It calculates average ratings and supports bulk deletion of ratings based on user, provider, or vehicle.
-BookingService manages the complete booking process, including booking creation, trip start and end, cost calculation, and payment processing. It validates user eligibility (e.g., age and license), updates vehicle availability, handles fallback scenarios for failed payments, and supports deletion of bookings and associated payments. The service also provides detailed booking views and booking history per user.
+**User Service **handles user-related functionality such as registration, login, and updating personal information (e.g., email and address).
+
+**Vehicle Service** manages all vehicle-related data. The VehicleService oversees the vehicle lifecycle, including registration, editing, deletion, availability checks, and restrictions. It also manages vehicle ratings, bookings, location tracking, and billing models. Providers can query and manage their own vehicles.
+
+**BookingService** manages the complete booking process, including booking creation, trip start and end, cost calculation, and payment processing. It validates user eligibility (e.g., age and license), updates vehicle availability, handles fallback scenarios for failed payments, and supports deletion of bookings and associated payments. The service also provides detailed booking views and booking history per user.
+
+**Payment Service** handles the creation and management of payments for bookings. It simulates payment statuses (e.g., completed, failed, pending), supports querying payment details, and allows deletion of payment records by user or booking ID.
+
+**Rating Service** enables users to submit and update ratings for both vehicles and providers. It calculates average ratings and supports bulk deletion of ratings based on user, provider, or vehicle.
 
 ## **Functionality**
 ## **Functional requirements** 
