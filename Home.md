@@ -8,7 +8,7 @@ The FlexiMove Platform is a comprehensive solution designed to facilitate the tr
 
 The application is organized as follows:
 
-**User Service **handles user-related functionality such as registration, login, and updating personal information (e.g., email and address).
+**User Service** handles user-related functionality such as registration, login, and updating personal information (e.g., email and address).
 
 **Vehicle Service** manages all vehicle-related data. The VehicleService oversees the vehicle lifecycle, including registration, editing, deletion, availability checks, and restrictions. It also manages vehicle ratings, bookings, location tracking, and billing models. Providers can query and manage their own vehicles.
 
