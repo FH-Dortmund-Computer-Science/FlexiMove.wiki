@@ -392,8 +392,29 @@ We used the online whiteboarding platform Miro (https://miro.com/) to document t
 ![Tactical Design Edited](https://github.com/user-attachments/assets/e81df734-e208-48d9-b524-28f76a879882)
 
 
-### Frontend design
-Describe the design of your architecture here, e.g. using UML models (class diagrams of the domain concepts, component diagrams of the microservice artifacts, deployment diagrams, etc.) and textual explanations. 
+### Frontend overview
+This section provides a structured overview of the FlexiMove frontend, which was build with Angular, highlighting the two distinct perspectives:
+* Private customers, who use the app to search, book and manage their vehicle bookings
+* Business providers, who use the app to monitor and manage their fleet
+
+#### Customer Interface
+**Key Features:**
+
+* Vehicle Search & Discovery
+** Customers can search for nearby available vehicles by entering an address (manually or using their current location) and a search radius. The results are shown on a map and in a detailed list. Vehicles can be sorted (e.g., by price, distance, ratings) and filtered based on type, license requirements, booking duration and more. 
+> **Note:** 
+>Vehicle Search is using the Geocoding API https://geocode.maps.co internally, so sometimes it can come to the "Error fetching vehicles"-failure because of the limited use of the corresponding API.
+* Booking Functionality
+** When booking a vehicle, the app automatically checks if the user meets the vehicle's age and license requirements. Bookings are confirmed and shown in the “My Bookings” section.
+* Booking Management
+** Customers can view all their bookings and perform actions such as cancel booking, start trip, end trip or pay—depending on the booking status. Completed, paid and cancelled trips allow submitting optional ratings for the vehicle and provider.
+> **Note:** 
+>A booking can be cancelled only if it's confirmed and has not been started yet.
+>A booking ...
+* Rating Submission
+** After using a vehicle, customers can rate both the vehicle and the provider. These ratings contribute to aggregated values shown in other users' search results.
+* User Profile
+** Customers can manage personal data such as name, date of birth, address, license type, phone number, email, password etc.. Login and logout functionality is also included.
 
 
 ## **Technologies**
