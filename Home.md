@@ -403,14 +403,14 @@ This section provides a structured overview of the FlexiMove frontend, which was
 * Vehicle Search & Discovery
   * Customers can search for nearby available vehicles by entering an address (manually or using their current location) and a search radius. The results are shown on a map and in a detailed list. Vehicles can be sorted (e.g., by price, distance, ratings) and filtered based on type, license requirements, booking duration and more. 
 > **Note:** 
->Vehicle Search is using the Geocoding API https://geocode.maps.co internally, so sometimes it can come to the "Error fetching vehicles"-failure because of the limited use of the corresponding API.
+> Vehicle Search is using the Geocoding API https://geocode.maps.co internally, so sometimes it can come to the "Error fetching vehicles"-failure because of the limited use of the corresponding API.
 * Booking Functionality
   * When booking a vehicle, the app automatically checks if the user meets the vehicle's age and license requirements. Bookings are confirmed and shown in the “My Bookings” section.
 * Booking Management
   * Customers can view all their bookings and perform actions such as cancel booking, start trip, end trip or pay—depending on the booking status. Completed, paid and cancelled trips allow submitting optional ratings for the vehicle and provider.
 > **Note:** 
->A booking can be cancelled only if it's confirmed and has not been started yet.
->Each booking includes information about both the pickup and drop-off locations. The pickup location refers to the predefined address where the vehicle is made available to the customer before the trip. However, this is not necessarily the same as the actual trip start location, which is only determined when the customer starts the trip. The drop-off location refers to the exact place where the customer ends the trip - this is recorded in real time at trip completion.
+> A booking can be cancelled only if it's confirmed and has not been started yet.
+> Each booking includes information about both the pickup and drop-off locations. The pickup location refers to the predefined address where the vehicle is made available to the customer before the trip. However, this is not necessarily the same as the actual trip start location, which is only determined when the customer starts the trip. The drop-off location refers to the exact place where the customer ends the trip - this is recorded in real time at trip completion.
 * Rating Submission
   * After using a vehicle, customers can rate both the vehicle and the provider. These ratings contribute to aggregated values shown in other users' search results.
 * User Profile
@@ -424,7 +424,7 @@ This section provides a structured overview of the FlexiMove frontend, which was
 * Vehicle Registration & Management
   * Providers can register new vehicles by clicking the "Register Vehicle"-button and entering model, identification number, type, billing model, price, address and vehicle restrictions. Vehicles can be edited or deleted via the dashboard.
 > **Note:** 
->A certain vehicle can be edited or deleted only if it's neither booked nor in use.
+> A certain vehicle can be edited or deleted only if it's neither booked nor in use.
 * Rating Data
   * Each vehicle contains up-to-date information about its current average rating.
   * Provider has a possibility to see his/her current average rating on the main page.
@@ -433,7 +433,7 @@ This section provides a structured overview of the FlexiMove frontend, which was
 * Account Deletion
   * Providers can delete their account. This also removes their vehicles and associated data, such as complete booking, rating and payment information.
 > **Note:** 
->An account can be deleted only if all vehicles are neither booked nor in use. For the available ones it's possible to change their status to "Retired".
+> An account can be deleted only if all vehicles are neither booked nor in use. For the available ones it's possible to change their status to "Retired".
 
 Both provider and a customer have a possibility to sign in, sign up or logout.
 
