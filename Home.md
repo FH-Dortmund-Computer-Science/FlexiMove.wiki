@@ -409,7 +409,6 @@ TODO Domain Model:
 
 Bounded Context with Context Mapping
 <img width="667" alt="Снимок экрана 2025-05-01 в 15 31 58" src="https://github.com/user-attachments/assets/d76e7874-3e49-44be-aaf2-db3f10b1b487" />
-* Admin (administration of users, vehicles, bookings, payments, and ratings information) and Notification (sending notifications e.g., booking confirmations, user has successfully registered confirmations) functionalities are optional, but Notification will be implemented inside of the User Management and Booking Context.
 
 | Context | Responsibility |
 |---------|----------------|
