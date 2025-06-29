@@ -8,15 +8,11 @@ The FlexiMove Platform is a comprehensive solution designed to facilitate the tr
 
 The application is organized as follows:
 
-The User context mainly handles user management, such as login, registration, and updating email or addresses.
-
-The Vehicle class manages all vehicles. The VehicleService controls their lifecycle, including registration, editing, deletion, and finding available vehicles. It also processes ratings, bookings, location data, and offers functions to query vehicles by provider as well as manage restrictions and billing models.
-
-The PaymentProcessingService handles payment processing for bookings. It creates payment records, simulates payment statuses (completed, failed, pending), allows querying payment status, and supports deleting payments by user or booking ID.
-
-The RatingService enables users to rate vehicles and providers, update ratings, calculate averages, and delete all ratings for a user, provider, or vehicle.
-
-The BookingService manages vehicle bookings, including creation, trip start and end, and payment processing. It validates user data, updates vehicle status, supports payment fallback handling, and allows deleting bookings and associated payments. It also provides booking details and lists for users.
+User Service handles user-related functionality such as registration, login, and updating personal information (e.g., email and address).
+Vehicle Service manages all vehicle-related data. The VehicleService oversees the vehicle lifecycle, including registration, editing, deletion, availability checks, and restrictions. It also manages vehicle ratings, bookings, location tracking, and billing models. Providers can query and manage their own vehicles.
+Payment Service handles the creation and management of payments for bookings. It simulates payment statuses (e.g., completed, failed, pending), supports querying payment details, and allows deletion of payment records by user or booking ID.
+Rating Service enables users to submit and update ratings for both vehicles and providers. It calculates average ratings and supports bulk deletion of ratings based on user, provider, or vehicle.
+BookingService manages the complete booking process, including booking creation, trip start and end, cost calculation, and payment processing. It validates user eligibility (e.g., age and license), updates vehicle availability, handles fallback scenarios for failed payments, and supports deletion of bookings and associated payments. The service also provides detailed booking views and booking history per user.
 
 ## **Functionality**
 ## **Functional requirements** 
