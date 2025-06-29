@@ -416,15 +416,46 @@ This section provides a structured overview of the FlexiMove frontend, which was
 
 * Booking Functionality
   * When booking a vehicle, the app automatically checks if the user meets the vehicle's age and license requirements. Bookings are confirmed and shown in the “My Bookings” section.
+
+<p>
+  <a href="https://raw.githubusercontent.com/FH-Dortmund-Computer-Science/FlexiMove/main/images/Book-Vehicle.png">
+    <img src="https://raw.githubusercontent.com/FH-Dortmund-Computer-Science/FlexiMove/main/images/Book-Vehicle.png" width="700px" />
+  </a>
+</p>
+
 * Booking Management
   * Customers can view all their bookings and perform actions such as cancel booking, start trip, end trip or pay—depending on the booking status. Completed, paid and cancelled trips allow submitting optional ratings for the vehicle and provider.
 > **Note:** 
 > A booking can be cancelled only if it's confirmed and has not been started yet.
 > Each booking includes information about both the pickup and drop-off locations. The pickup location refers to the predefined address where the vehicle is made available to the customer before the trip. However, this is not necessarily the same as the actual trip start location, which is only determined when the customer starts the trip. The drop-off location refers to the exact place where the customer ends the trip - this is recorded in real time at trip completion.
+
+<p>
+  <a href="https://raw.githubusercontent.com/FH-Dortmund-Computer-Science/FlexiMove/main/images/Booking-Start-Trip.png">
+    <img src="https://raw.githubusercontent.com/FH-Dortmund-Computer-Science/FlexiMove/main/images/Booking-Start-Trip.png" width="45%" />
+  </a>
+  <a href="https://raw.githubusercontent.com/FH-Dortmund-Computer-Science/FlexiMove/main/images/Booking-Paid-Trip.png">
+    <img src="https://raw.githubusercontent.com/FH-Dortmund-Computer-Science/FlexiMove/main/images/Booking-Paid-Trip.png" width="45%" />
+  </a>
+</p>
+
 * Rating Submission
   * After using a vehicle, customers can rate both the vehicle and the provider. These ratings contribute to aggregated values shown in other users' search results.
+
+<p>
+  <a href="https://raw.githubusercontent.com/FH-Dortmund-Computer-Science/FlexiMove/main/images/Booking-Submit-Rating.png">
+    <img src="https://raw.githubusercontent.com/FH-Dortmund-Computer-Science/FlexiMove/main/images/Booking-Submit-Rating.png" width="700px" />
+  </a>
+</p>
+
 * User Profile
   * Customers can manage personal data such as name, date of birth, address, license type, phone number, email, password etc.. Each user has a possibility to delete his/her account, if there are no unpaid or not cancelled bookings.
+
+<p>
+  <a href="https://raw.githubusercontent.com/FH-Dortmund-Computer-Science/FlexiMove/main/images/MyAccount-Customer.png">
+    <img src="https://raw.githubusercontent.com/FH-Dortmund-Computer-Science/FlexiMove/main/images/MyAccount-Customer.png" width="700px" />
+  </a>
+</p>
+
 
 #### Provider Interface
 **Key Features:**
