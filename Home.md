@@ -414,7 +414,7 @@ This section provides a structured overview of the FlexiMove frontend, which was
 * Rating Submission
   * After using a vehicle, customers can rate both the vehicle and the provider. These ratings contribute to aggregated values shown in other users' search results.
 * User Profile
-  * Customers can manage personal data such as name, date of birth, address, license type, phone number, email, password etc.. Each user has a possibility to delete his/her account, if there are no unpaid or not cancelled bookings. Login and logout functionality is also included.
+  * Customers can manage personal data such as name, date of birth, address, license type, phone number, email, password etc.. Each user has a possibility to delete his/her account, if there are no unpaid or not cancelled bookings.
 
 #### Provider Interface
 **Key Features:**
@@ -434,6 +434,8 @@ This section provides a structured overview of the FlexiMove frontend, which was
   * Providers can delete their account. This also removes their vehicles and associated data, such as complete booking, rating and payment information.
 > **Note:** 
 >An account can be deleted only if all vehicles are neither booked nor in use. For the available ones it's possible to change their status to "Retired".
+
+Both provider and a customer have a possibility to sign in, sign up or logout.
 
 
 ## **Technologies**
