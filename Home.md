@@ -385,7 +385,8 @@ We used the online whiteboarding platform Miro (https://miro.com/) to document t
 ![Booking_Context_Tactical_Design](https://www.plantuml.com/plantuml/png/jLDDRnen4BtpAqPSahI5fbSKeH0W5Iea4T3S7NjOt7ZjbJsRP5lblzTUl2wxIfjJ9T2EtnlFnvlnfIDcgSnLpprANJ3BSlZL0zWpBPwj948DEwOSUipjcJ3FKcS9oOqsV6zDZa2s38YI6gag48oblV40Lyov2P6L3oNXWXkzaJyHpdkllLx1-2FB4FfNnZo6k2kc_Jb7JJ0rcl25-dKr9_ve4MOcPrB3oWXKJMXexbvSJBBCOiO8ryRGU5pV11Z0my5Z8KRUEPgHAXtQW7_ttmG-uLvoXG6_ZsP3EM9KkXHdKnyZHpB7QwyVZc3Rc97Ynj78rwsngf6Fm2qomXZcz2oYzJ2sLXO9GIrQPyuqHzMzLrZ3qRaxLWNjQlZL_vD68OGNQAv9KdMa37ayj1durACr9VaUbjBHnLSqIyCPIQF7aHOU3qMCO1QjXYXjxUY9Q4NYIYeLHDSx4-kro8qLJUJZUa_WdgaIuVRX1t9oSEfaNYYvaoZEkYDV2DzJxNxm7e-JHnh0NpsEYdh31tMPjuSSvFDW4c-wda-syzadcDxUN2_Mgs1kjfDrn5Pto_d1dDnCvyjbCEycYrdJQTtgfF2j7JI03TedoR7Ruv5BzF3v_ySAPKWHcY4ngLnxAciiZ9DaREMFKXFQ7UFOLFc7JTNjf1PNrK8q2I9mU6W9TEm9qw4i12Divvs_45hDLADFUoDQjSIt6XrRL7mO3HLZVyFAzwLgSTrU5iwZiI7eV-d3Xy40-kV3eJU3W4ViS3XkRyVRt49qyBIMRRppGkhVFnPWC4WPHd4BtEVSYA29U_zcTsGZADtxzpho-iJ6M25rI0xFalRl1cWFOGHaPPQXTRtNtYLgKURgDm00)
 
 #### Tactical Design of the Payment Service Bounded Context
-![tactical-design](https://github.com/user-attachments/assets/7632b8f8-7b54-4926-a0c1-0511ad5cfa6b)
+![Screenshot 2025-06-29 at 7 39 00 PM](https://github.com/user-attachments/assets/c3049022-c1dd-4506-84cb-55b7efc323fe)
+
 
 #### Tactical Design of the Rating Service Bounded Context
 ![Tactical Design Edited](https://github.com/user-attachments/assets/e81df734-e208-48d9-b524-28f76a879882)
