@@ -404,6 +404,16 @@ This section provides a structured overview of the FlexiMove frontend, which was
   * Customers can search for nearby available vehicles by entering an address (manually or using their current location) and a search radius. The results are shown on a map and in a detailed list. Vehicles can be sorted (e.g., by price, distance, ratings) and filtered based on type, license requirements, booking duration and more. 
 > **Note:** 
 > Vehicle Search is using the Geocoding API https://geocode.maps.co internally, so sometimes it can come to the "Error fetching vehicles"-failure because of the limited use of the corresponding API.
+
+<p>
+  <a href="https://raw.githubusercontent.com/FH-Dortmund-Computer-Science/FlexiMove/main/images/customer-page.png">
+    <img src="https://raw.githubusercontent.com/FH-Dortmund-Computer-Science/FlexiMove/main/images/customer-page.png" width="45%" />
+  </a>
+  <a href="https://raw.githubusercontent.com/FH-Dortmund-Computer-Science/FlexiMove/main/images/customer-vehicle-result.png">
+    <img src="https://raw.githubusercontent.com/FH-Dortmund-Computer-Science/FlexiMove/main/images/customer-vehicle-result.png" width="45%" />
+  </a>
+</p>
+
 * Booking Functionality
   * When booking a vehicle, the app automatically checks if the user meets the vehicle's age and license requirements. Bookings are confirmed and shown in the “My Bookings” section.
 * Booking Management
