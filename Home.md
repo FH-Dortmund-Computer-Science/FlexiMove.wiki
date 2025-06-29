@@ -303,9 +303,25 @@ Deletes all payments associated with a booking – e.g., in case of cancellation
 Priority: Medium
 Actors: System, Admin
 ```
-### **Functional requirements for Rating-Context**
 ```
 ID: Flexi-35
+Name: Raw Payment Creation Endpoint
+Description:
+Allows direct creation of a Payment entity through an unfiltered endpoint (POST /api/payments). This bypasses the standard business logic (e.g., status evaluation, transaction ID generation) and can be used for internal testing, manual insertion, or admin utilities.
+Priority: Low
+Actors: Developer, Admin
+```
+```
+ID: Flexi-36
+Name: Raw Payment Fetch Endpoint
+Description:
+Provides direct access to a Payment entity by ID via GET /api/payments/{paymentId} without business logic or DTO mapping. Useful for debugging or internal inspection of the complete payment structure.
+Priority: Low
+Actors: Developer, Admin
+```
+### **Functional requirements for Rating-Context**
+```
+ID: Flexi-37
 Name: Vehicle Rating
 Description:
 Allows users to rate vehicles. Existing ratings by a user for a vehicle can be updated.
@@ -313,7 +329,7 @@ Priority: High
 Actors: User, System
 ```
 ```
-ID: Flexi-36
+ID: Flexi-38
 Name: Provider Rating
 Description:
 Allows users to rate providers. Existing ratings by a user for a provider can be updated.
@@ -321,7 +337,7 @@ Priority: High
 Actors: User, System
 ```
 ```
-ID: Flexi-37
+ID: Flexi-39
 Name: Retrieve Average Vehicle Rating
 Description:
 Returns the average rating of a vehicle. If no rating exists, 0 is returned.
@@ -329,7 +345,7 @@ Priority: Medium
 Actors: System, User
 ```
 ```
-ID: Flexi-38
+ID: Flexi-40
 Name: Retrieve Average Provider Rating
 Description:
 Returns the average rating of a provider. If no rating exists, 0 is returned.
@@ -337,7 +353,7 @@ Priority: Medium
 Actors: System, User
 ```
 ```
-ID: Flexi-39
+ID: Flexi-41
 Name: Delete All Ratings by User
 Description:
 Deletes all ratings made by a user for vehicles and providers, e.g., during account deletion.
@@ -345,7 +361,7 @@ Priority: Medium
 Actors: System, Admin
 ```
 ```
-ID: Flexi-40
+ID: Flexi-42
 Name: Delete All Ratings of a Provider
 Description:
 Deletes all ratings associated with a specific provider.
@@ -353,7 +369,7 @@ Priority: Medium
 Actors: System, Admin
 ```
 ```
-ID: Flexi-41
+ID: Flexi-43
 Name: Delete All Ratings of a Vehicle
 Description:
 Deletes all ratings associated with a specific vehicle.
