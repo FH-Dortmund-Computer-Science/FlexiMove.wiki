@@ -416,22 +416,14 @@ The UserService is a Spring-based service that provides the core business logic 
 - Vehicle Service
 
     - Implemented with Spring Boot
-    - Stores vehicle data in PostgreSQL with PostGIS extension
-    - Publishes vehicle status updates to Kafka
+    - Stores vehicle data in Spring H2 in-memory database
     - Implements CRUD operations for vehicle management
 
-- Search Service
-
-     - Implements geospatial search using PostGIS
-     - Caches frequently accessed location data in Redis
-     - Subscribes to Kafka for real-time vehicle status updates
-     - Provides filtering capabilities based on vehicle type and restrictions
 
 - Booking Service
 
      - Manages the booking lifecycle
-     - Stores booking data in PostgreSQL
-     - Publishes booking events to Kafka
+     - Stores booking data in H2 in-memory database
      - Implements transactional boundaries for booking operations
 
 - Payment Service
@@ -439,7 +431,6 @@ The UserService is a Spring-based service that provides the core business logic 
      - Integrates with payment gateways
      - Implements different billing models
      - Ensures PCI compliance for payment processing
-     - Publishes payment events to Kafka
 
 - Rating Service
 
