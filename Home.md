@@ -361,6 +361,12 @@ Description of the domain concepts in the form of one or more DDD models and tex
 #### Bounded Context with Context Mapping
 <img width="597" alt="realised" src="https://github.com/user-attachments/assets/dea05460-a994-48f7-898c-3f3ea7e43172" />
 
+> **Note:**  
+> This context map illustrates the current relationships between bounded contexts in the application.  
+> In several cases, the pattern used is *Conformist*, meaning the downstream service adopts the data model and API of the upstream service without translation or isolation.  
+> While this can simplify short-term integration, it introduces tight coupling and increases the risk of breakage when upstream services evolve.  
+> In a real-world, production-grade system, it is recommended to implement an **Anticorruption Layer (ACL)** in places for example like **Booking**-**Payment**-connection.
+
 
 | Context | Responsibility |
 |---------|----------------|
