@@ -433,7 +433,7 @@ Tactical Design of the Payment Service Bounded Context
 ![tactical-design](https://github.com/user-attachments/assets/7632b8f8-7b54-4926-a0c1-0511ad5cfa6b)
 
 Tactical Design of the Rating Service Bounded Context
-[![Rating Context Tactical Design](https://github.com/user-attachments/assets/a1dc4d9f-cd75-4c77-8666-d4850502ebeb)](https://github.com/user-attachments/assets/a1dc4d9f-cd75-4c77-8666-d4850502ebeb)
+![TacTical Design Rating](https://github.com/user-attachments/assets/0e0cc92f-106b-4a15-84f1-37afe783dba4)
 
 
 
