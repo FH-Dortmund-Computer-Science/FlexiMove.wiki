@@ -462,21 +462,51 @@ This section provides a structured overview of the FlexiMove frontend, which was
 
 * Dashboard with Live Map and Statistics
   * Providers see all their registered vehicles on an interactive map. A pie chart summarizes current statuses (e.g. available, in use, retired, maintenance etc.).
+
+<p>
+  <a href="https://raw.githubusercontent.com/FH-Dortmund-Computer-Science/FlexiMove/main/images/provider-main-page.png">
+    <img src="https://raw.githubusercontent.com/FH-Dortmund-Computer-Science/FlexiMove/main/images/provider-main-page.png" width="700px" />
+  </a>
+</p>
+
 * Vehicle Registration & Management
   * Providers can register new vehicles by clicking the "Register Vehicle"-button and entering model, identification number, type, billing model, price, address and vehicle restrictions. Vehicles can be edited or deleted via the dashboard.
 > **Note:** 
 > A certain vehicle can be edited or deleted only if it's neither booked nor in use.
+
+<p>
+  <a href="https://raw.githubusercontent.com/FH-Dortmund-Computer-Science/FlexiMove/main/images/provider-register-vehicle.png">
+    <img src="https://raw.githubusercontent.com/FH-Dortmund-Computer-Science/FlexiMove/main/images/provider-register-vehicle.png" width="700px" />
+  </a>
+</p>
+
 * Rating Data
   * Each vehicle contains up-to-date information about its current average rating.
   * Provider has a possibility to see his/her current average rating on the main page.
 * Account Management
   * The "My Account" section allows business users to update their company name, contact information, email, password, and optionally payment info.
+
+<p>
+  <a href="https://raw.githubusercontent.com/FH-Dortmund-Computer-Science/FlexiMove/main/images/provider-account.png">
+    <img src="https://raw.githubusercontent.com/FH-Dortmund-Computer-Science/FlexiMove/main/images/provider-account.png" width="700px" />
+  </a>
+</p>
+
 * Account Deletion
   * Providers can delete their account. This also removes their vehicles and associated data, such as complete booking, rating and payment information.
 > **Note:** 
 > An account can be deleted only if all vehicles are neither booked nor in use. For the available ones it's possible to change their status to "Retired".
 
 Both provider and a customer have a possibility to sign in, sign up or logout.
+
+<p>
+  <a href="https://raw.githubusercontent.com/FH-Dortmund-Computer-Science/FlexiMove/main/images/sign-in.png">
+    <img src="https://raw.githubusercontent.com/FH-Dortmund-Computer-Science/FlexiMove/main/images/sign-in.png" width="45%" />
+  </a>
+  <a href="https://raw.githubusercontent.com/FH-Dortmund-Computer-Science/FlexiMove/main/images/sign-up.png">
+    <img src="https://raw.githubusercontent.com/FH-Dortmund-Computer-Science/FlexiMove/main/images/sign-up.png" width="45%" />
+  </a>
+</p>
 
 
 ## **Technologies**
