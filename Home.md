@@ -410,7 +410,7 @@ This section provides a structured overview of the FlexiMove frontend, which was
   * Customers can view all their bookings and perform actions such as cancel booking, start trip, end trip or pay—depending on the booking status. Completed, paid and cancelled trips allow submitting optional ratings for the vehicle and provider.
 > **Note:** 
 >A booking can be cancelled only if it's confirmed and has not been started yet.
->A booking ...
+>Each booking includes information about both the pickup and drop-off locations. The pickup location refers to the predefined address where the vehicle is made available to the customer before the trip. However, this is not necessarily the same as the actual trip start location, which is only determined when the customer starts the trip. The drop-off location refers to the exact place where the customer ends the trip - this is recorded in real time at trip completion.
 * Rating Submission
   * After using a vehicle, customers can rate both the vehicle and the provider. These ratings contribute to aggregated values shown in other users' search results.
 * User Profile
