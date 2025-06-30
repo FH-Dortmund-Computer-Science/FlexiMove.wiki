@@ -519,13 +519,11 @@ Both provider and a customer have a possibility to sign in, sign up or logout.
     - Maven
     - Domain-Driven Design (DDD)
     
-
   * Microservice Architecture
 
     - Spring Cloud OpenFeign (Service Communication)
     - Resilience4j (Circuit Breaker Pattern)
     - RESTful API Design (Synchronous Communication)
-    - Domain-Driven Design (DDD)
 
   * Database & Persistence
 
@@ -533,47 +531,3 @@ Both provider and a customer have a possibility to sign in, sign up or logout.
     - Spring Data JPA
     - H2 in-memory database
 
-
-- User Service
-
-The UserService is a Spring-based service that provides the core business logic for managing users in a carsharing or booking system. It supports two user roles:
-
-* * Customer (end user)
-
-* * Provider (vehicle provider)
-
-
-- Provider Service
-
-    - Implemented with Spring Boot
-    - Stores provider data in MongoDB
-    - Exposes REST APIs for provider registration, profile management, and fleet analytics
-    - Implements role-based access control for provider operations
-
-- Vehicle Service
-
-    - Implemented with Spring Boot
-    - Stores vehicle data in Spring H2 in-memory database
-    - Implements CRUD operations for vehicle management
-
-
-- Booking Service
-
-     - Manages the booking lifecycle
-     - Stores booking data in H2 in-memory database
-     - Implements transactional boundaries for booking operations
-
-- Payment Service
-
-     - Integrates with payment gateways
-     - Implements different billing models
-     - Ensures PCI compliance for payment processing
-
-- Rating Service
-
-     - Framework: Spring Boot  
-     - API layer: `RatingController` (REST endpoints for provider/vehicle ratings and averages)  
-     - Domain logic: `RatingService` (handles scoring and averaging)  
-     - Persistence: Spring Data JPA + H2 in-memory database  
-     - Discovery: Eureka client  
-     - Errors: GlobalExceptionHandler for handling not-found and generic exceptions
