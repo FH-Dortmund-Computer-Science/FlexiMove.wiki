@@ -510,18 +510,26 @@ Both provider and a customer have a possibility to sign in, sign up or logout.
 
 
 ## **Technologies**
+
    * Core Technologies
 
     - Java 
     - Spring Boot
     - Spring Cloud
     - Domain-Driven Design (DDD)
+
   * Microservice Architecture
 
     - Spring Cloud OpenFeign (Service Communication)
     - Resilience4j (Circuit Breaker Pattern)
     - RESTful API Design (Synchronous Communication)
     - Domain-Driven Design (DDD)
+
+  * Database & Persistence
+
+   - JPA/Hibernate
+   - Spring Data JPA
+   - H2 in-memory database
 
 
 - User Service
