@@ -518,6 +518,7 @@ Both provider and a customer have a possibility to sign in, sign up or logout.
     - Spring Cloud
     - Maven
     - Domain-Driven Design (DDD)
+    - Angular 16 (Frontend)
     
   * Microservice Architecture
 
