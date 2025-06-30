@@ -511,12 +511,14 @@ Both provider and a customer have a possibility to sign in, sign up or logout.
 
 ## **Technologies**
 
-   * Core Technologies
+  * Core Technologies
 
     - Java 
     - Spring Boot
     - Spring Cloud
+    - Maven
     - Domain-Driven Design (DDD)
+    
 
   * Microservice Architecture
 
