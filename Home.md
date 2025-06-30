@@ -510,11 +510,19 @@ Both provider and a customer have a possibility to sign in, sign up or logout.
 
 
 ## **Technologies**
-   * Core Technologies*
+   * Core Technologies
 
+    - Java 
     - Spring Boot
     - Spring Cloud
-    - Maven: dependency management
+    - Domain-Driven Design (DDD)
+  * Microservice Architecture
+
+    - Spring Cloud OpenFeign (Service Communication)
+    - Resilience4j (Circuit Breaker Pattern)
+    - RESTful API Design (Synchronous Communication)
+    - Domain-Driven Design (DDD)
+
 
 - User Service
 
