@@ -403,7 +403,7 @@ This section provides a structured overview of the FlexiMove frontend, which was
 * Vehicle Search & Discovery
   * Customers can search for nearby available vehicles by entering an address (manually or using their current location) and a search radius. The results are shown on a map and in a detailed list. Vehicles can be sorted (e.g., by price, distance, ratings) and filtered based on type, license requirements, booking duration and more. 
 > **Note:** 
-> Vehicle Search is using the Geocoding API https://geocode.maps.co internally, so sometimes it can come to the "Error fetching vehicles"-failure because of the limited use of the corresponding API.
+> Vehicle Search is using the Geocoding API https://geocode.maps.co internally, so sometimes it can come to the "Error fetching vehicles"-failure (429 Too Many Requests on GET request for "https://geocode.maps.co/reverse") because of the limited use of the corresponding API.
 
 <p>
   <a href="https://raw.githubusercontent.com/FH-Dortmund-Computer-Science/FlexiMove/main/images/customer-page.png">
