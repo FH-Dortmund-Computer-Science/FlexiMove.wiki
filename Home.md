@@ -527,9 +527,9 @@ Both provider and a customer have a possibility to sign in, sign up or logout.
 
   * Database & Persistence
 
-   - JPA/Hibernate
-   - Spring Data JPA
-   - H2 in-memory database
+    - JPA/Hibernate
+    - Spring Data JPA
+    - H2 in-memory database
 
 
 - User Service
