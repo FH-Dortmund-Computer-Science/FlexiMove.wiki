@@ -510,6 +510,7 @@ Both provider and a customer have a possibility to sign in, sign up or logout.
 
 
 ## **Technologies**
+   * Core Technologies*
 
     - Spring Boot
     - Spring Cloud
